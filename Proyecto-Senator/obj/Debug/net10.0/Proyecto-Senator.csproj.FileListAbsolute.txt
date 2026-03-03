@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\bin\Debug\net10.0\Proyecto-Senator.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\bin\Debug\net10.0\Proyecto-Senator.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\bin\Debug\net10.0\Proyecto-Senator.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\bin\Debug\net10.0\Proyecto-Senator.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\bin\Debug\net10.0\Proyecto-Senator.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\refint\Proyecto-Senator.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\Proyecto-Senator.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Mini Proyecto Senator\Proyecto-Senator\obj\Debug\net10.0\ref\Proyecto-Senator.dll
